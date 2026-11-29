@@ -1670,5 +1670,27 @@
    "badge": "Olympiacos 2–4 Milan",
    "url": "https://milanisti.net/it/#a-olympiacos"
   }
+ },
+ {
+  "id": "f-cagliari",
+  "date": "2026-11-29",
+  "no": {
+   "title": "Cagliari–Milan – kommentar: uten Modrić og Pavlović må Milan vinne på bredden",
+   "ingress": "Milan reiser til Sardinia uten Modrić og Pavlović, men med Ramos og Camarda tilbake. Mot et Cagliari som har tapt fem av seks, er spørsmålet om bredden holder når Amorim ikke har stilt til pressekonferanse.",
+   "badge": "Før kamp: Cagliari–Milan",
+   "url": "https://milanisti.net/no/#f-cagliari"
+  },
+  "en": {
+   "title": "Cagliari–Milan – comment: without Modrić and Pavlović, Milan must win on depth",
+   "ingress": "Milan travel to Sardinia without Modrić and Pavlović, but with Ramos and Camarda back. Against a Cagliari side who have lost five of six, the question is whether the depth holds, with Amorim not having faced a press conference.",
+   "badge": "Preview: Cagliari–Milan",
+   "url": "https://milanisti.net/#f-cagliari"
+  },
+  "it": {
+   "title": "Cagliari–Milan – commento: senza Modrić e Pavlović il Milan deve vincere con la profondità della rosa",
+   "ingress": "Il Milan vola in Sardegna senza Modrić e Pavlović, ma con Ramos e Camarda di nuovo a disposizione. Contro un Cagliari che ha perso cinque delle ultime sei, la domanda è se la profondità della rosa regge, con Amorim che non si è presentato in conferenza stampa.",
+   "badge": "Anteprima: Cagliari–Milan",
+   "url": "https://milanisti.net/it/#f-cagliari"
+  }
  }
 ]
