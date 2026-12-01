@@ -1694,6 +1694,28 @@
   }
  },
  {
+  "id": "n-krosche-presser",
+  "date": "2026-12-01",
+  "no": {
+   "title": "«Vi er tre»: Cardinale lover scudetto i år og et Milan der ingen bestemmer alene",
+   "ingress": "Gerry Cardinale sa under Markus Krösches presentasjon på Milanello at Milan skal vinne scudetto allerede i år, og at de sportslige beslutningene skal tas av tre personer, ikke én. Krösche ville ikke si noe om januar, navn eller kontrakter.",
+   "badge": "Nyheter",
+   "url": "https://milanisti.net/no/#n-krosche-presser"
+  },
+  "en": {
+   "title": "“We are three”: Cardinale promises the scudetto this year and a Milan where nobody decides alone",
+   "ingress": "Gerry Cardinale said at Markus Krösche's presentation at Milanello that Milan will win the scudetto this very year, and that sporting decisions will be made by three people, not one. Krösche would not say anything about January, names or contracts.",
+   "badge": "News",
+   "url": "https://milanisti.net/#n-krosche-presser"
+  },
+  "it": {
+   "title": "«Siamo in tre»: Cardinale promette lo scudetto quest'anno e un Milan in cui nessuno decide da solo",
+   "ingress": "Gerry Cardinale ha detto alla presentazione di Markus Krösche a Milanello che il Milan vincerà lo scudetto già quest'anno e che le decisioni sportive saranno prese da tre persone, non da una. Krösche non ha voluto dire nulla su gennaio, nomi o contratti.",
+   "badge": "Notizie",
+   "url": "https://milanisti.net/it/#n-krosche-presser"
+  }
+ },
+ {
   "id": "n-krosche-official",
   "date": "2026-12-01",
   "no": {
