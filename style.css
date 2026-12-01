@@ -1675,3 +1675,8 @@ body:has(.to-frame) .fin-upd { font-size: 0.72rem; margin-top: 1rem; }
 .bp-e{font-size:.72rem!important}.bp-e.multi{font-size:.7rem!important}
 .bp-sums .bp-sum{font-size:.8rem}
 .bp-sums,.bp-sums .bp-sum{font-size:.68rem!important}.bp-sums .bp-boot{width:1.6em;height:1.11em}
+/* Åpnet sak: ekte bilder (8:5) fyller tekstbredden uten svarte rammer (Fredrik 1.12.2026) */
+@media (min-width: 761px) {
+  .feed .item:has(.readmore[aria-expanded="true"]) .art-fig.real-photo { height: auto; aspect-ratio: 8 / 5; }
+  .feed .item:has(.readmore[aria-expanded="true"]) .art-fig.real-photo img:not(.comp-logo) { object-fit: cover; }
+}
