@@ -1680,3 +1680,12 @@ body:has(.to-frame) .fin-upd { font-size: 0.72rem; margin-top: 1rem; }
   .feed .item:has(.readmore[aria-expanded="true"]) .art-fig.real-photo { height: clamp(20rem, 38vw, 34rem); aspect-ratio: auto; }
   .feed .item:has(.readmore[aria-expanded="true"]) .art-fig.real-photo img:not(.comp-logo) { object-fit: cover; }
 }
+/* Åpnet sak desktop: bilde, tabeller og børs i full menybredde, løpende tekst i lesekolonne (Fredrik 1.12.2026) */
+@media (min-width: 761px) {
+  .feed .item:has(.readmore[aria-expanded="true"]) .txt > .ingress,
+  .feed .item:has(.readmore[aria-expanded="true"]) .txt .body > p:not(.sources):not(.credit):not(.pubtime),
+  .feed .item:has(.readmore[aria-expanded="true"]) .txt .body > ul,
+  .feed .item:has(.readmore[aria-expanded="true"]) .txt .body > ol,
+  .feed .item:has(.readmore[aria-expanded="true"]) .txt .body > h4,
+  .feed .item:has(.readmore[aria-expanded="true"]) .txt .body > blockquote { max-width: 46rem; }
+}
