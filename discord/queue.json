@@ -1692,5 +1692,27 @@
    "badge": "Anteprima: Cagliari–Milan",
    "url": "https://milanisti.net/it/#f-cagliari"
   }
+ },
+ {
+  "id": "a-cagliari",
+  "date": "2026-12-01",
+  "no": {
+   "title": "Milan vant i Cagliari på en keeperfeil, og Amorim kaller det intelligens",
+   "ingress": "Rabiot scoret etter åtte minutter på en keeperfeil, og Milan la aldri inn nummer to. Var Amorims «intelligens» nok, eller er en ledelse på ett mål en risiko Milan ikke bør leve med?",
+   "badge": "Cagliari 0–1 Milan",
+   "url": "https://milanisti.net/no/#a-cagliari"
+  },
+  "en": {
+   "title": "Milan won in Cagliari on a goalkeeping error, and Amorim calls it intelligence",
+   "ingress": "Rabiot scored after eight minutes on a goalkeeping error, and Milan never added a second. Was Amorim’s “intelligence” enough, or is a one-goal lead a risk Milan should not live with?",
+   "badge": "Cagliari 0–1 Milan",
+   "url": "https://milanisti.net/#a-cagliari"
+  },
+  "it": {
+   "title": "Il Milan vince a Cagliari su un errore del portiere, e Amorim lo chiama intelligenza",
+   "ingress": "Rabiot ha segnato dopo otto minuti su un errore del portiere, e il Milan non ha mai messo dentro il secondo gol. L’«intelligenza» di Amorim è bastata, o un vantaggio di un solo gol è un rischio con cui il Milan non dovrebbe convivere?",
+   "badge": "Cagliari 0–1 Milan",
+   "url": "https://milanisti.net/it/#a-cagliari"
+  }
  }
 ]
