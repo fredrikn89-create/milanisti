@@ -1680,21 +1680,12 @@ body:has(.to-frame) .fin-upd { font-size: 0.72rem; margin-top: 1rem; }
   .feed .item:has(.readmore[aria-expanded="true"]) .art-fig.real-photo { height: clamp(20rem, 38vw, 34rem); aspect-ratio: auto; }
   .feed .item:has(.readmore[aria-expanded="true"]) .art-fig.real-photo img:not(.comp-logo) { object-fit: cover; }
 }
-/* Åpnet sak desktop: bilde, tabeller og børs i full menybredde, løpende tekst i lesekolonne (Fredrik 1.12.2026) */
+/* Åpnet sak desktop: alt under bildet i én sentrert kolonne på 55rem (Fredrik 1.12.2026) */
 @media (min-width: 761px) {
-  .feed .item:has(.readmore[aria-expanded="true"]) .txt > .ingress,
-  .feed .item:has(.readmore[aria-expanded="true"]) .txt .body > p:not(.sources):not(.credit):not(.pubtime),
-  .feed .item:has(.readmore[aria-expanded="true"]) .txt .body > ul,
-  .feed .item:has(.readmore[aria-expanded="true"]) .txt .body > ol,
-  .feed .item:has(.readmore[aria-expanded="true"]) .txt .body > h4,
-  .feed .item:has(.readmore[aria-expanded="true"]) .txt .body > blockquote { max-width: 46rem; }
-}
-/* Lesekolonnen sentrert under bildet (Fredrik 1.12.2026) */
-@media (min-width: 761px) {
-  .feed .item:has(.readmore[aria-expanded="true"]) .txt > :is(.readless-top, .meta, h3, .ingress, .actions),
-  .feed .item:has(.readmore[aria-expanded="true"]) .txt .body > :is(p, ul, ol, h4, blockquote, .related) {
-    max-width: 46rem; width: 100%; margin-left: max(0px, calc((100% - 46rem) / 2)); margin-right: 0; box-sizing: border-box;
+  .feed .item:has(.readmore[aria-expanded="true"]) .txt > :not(.readless-top),
+  .feed .item:has(.readmore[aria-expanded="true"]) .txt .body > :not(.vids) {
+    max-width: 55rem; width: 100%; margin-left: max(0px, calc((100% - 55rem) / 2)); margin-right: 0; box-sizing: border-box;
   }
-  .feed .item:has(.readmore[aria-expanded="true"]) .txt > .readless-top { width: auto; }
+  .feed .item:has(.readmore[aria-expanded="true"]) .txt > .readless-top { margin-left: max(0px, calc((100% - 55rem) / 2)); }
+  .feed .item:has(.readmore[aria-expanded="true"]) .txt .body > .vids { margin-left: max(0px, calc((100% - 55rem) / 2)); }
 }
-@media (min-width: 761px) { .feed .item:has(.readmore[aria-expanded="true"]) .txt .body > .vids { margin-left: max(0px, calc((100% - 46rem) / 2)); } }
