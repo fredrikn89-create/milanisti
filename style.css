@@ -1689,3 +1689,12 @@ body:has(.to-frame) .fin-upd { font-size: 0.72rem; margin-top: 1rem; }
   .feed .item:has(.readmore[aria-expanded="true"]) .txt .body > h4,
   .feed .item:has(.readmore[aria-expanded="true"]) .txt .body > blockquote { max-width: 46rem; }
 }
+/* Lesekolonnen sentrert under bildet (Fredrik 1.12.2026) */
+@media (min-width: 761px) {
+  .feed .item:has(.readmore[aria-expanded="true"]) .txt > :is(.readless-top, .meta, h3, .ingress, .actions),
+  .feed .item:has(.readmore[aria-expanded="true"]) .txt .body > :is(p, ul, ol, h4, blockquote, .related) {
+    max-width: 46rem; width: 100%; margin-left: max(0px, calc((100% - 46rem) / 2)); margin-right: 0; box-sizing: border-box;
+  }
+  .feed .item:has(.readmore[aria-expanded="true"]) .txt > .readless-top { width: auto; }
+}
+@media (min-width: 761px) { .feed .item:has(.readmore[aria-expanded="true"]) .txt .body > .vids { margin-left: max(0px, calc((100% - 46rem) / 2)); } }
