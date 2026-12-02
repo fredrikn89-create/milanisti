@@ -193,6 +193,7 @@ details.expl>summary::-webkit-details-marker{display:none}
 details.expl>summary:before{content:"ⓘ";font-size:.9rem}
 details.expl[open]>summary{color:var(--fg,#1a1614);border-color:var(--fg,#1a1614)}
 details.expl>div,details.expl>p{margin-top:.6rem}
+.seg{display:flex;flex-wrap:wrap;gap:.4rem;margin:.2rem 0 .7rem}.seg-l{font:600 .78rem var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin-top:.4rem}.seg button{border:1.5px solid var(--rule,#d9d2ca);background:#fff;padding:.4rem .7rem;border-radius:6px;cursor:pointer;font:600 .84rem var(--body);color:inherit}.seg button[aria-pressed="true"]{border-color:var(--fg,#1a1614);background:var(--fg,#1a1614);color:#fff}.sc-note{font-size:.78rem;color:var(--muted);margin:.2rem 0 .6rem}.sc-res{font-size:.88rem;margin:.3rem 0 .8rem}
 </style>
 
 <div class="wrap">
@@ -218,6 +219,7 @@ details.expl>div,details.expl>p{margin-top:.6rem}
     <div class="locked"><span>Indebitamento netto <em class="bdg bal">Stato patrimoniale</em></span><b>145,3 mln</b><span>2025/26</span></div>
     <div class="locked"><span>Costo della rosa <em class="bdg res">Conto economico</em></span><b>64,8 %</b><span>Il limite FPF è il 70 %. (Stipendi, tutti i dipendenti 179,9 + amm. 121,2) ÷ ricavi 464,6. Stesso metodo della pagina Bilanci; il dato ufficiale UEFA non è pubblico.</span></div>
   </div>
+  <h3 class="h3">Base di calcolo <small>Confronta due stagioni e scenari di ricavi</small></h3><div class="seg-l">Stagione</div><div class="seg" id="sc-sea"><button type="button" data-v="0" aria-pressed="true">25/26 (bilancio)</button><button type="button" data-v="1" aria-pressed="false">26/27 (stima)</button></div><div class="seg-l">Ricavi europei (UEFA)</div><div class="seg" id="sc-eu"><button type="button" data-v="0" aria-pressed="true">Come oggi</button><button type="button" data-v="33" aria-pressed="false">Vince l'Europa League</button><button type="button" data-v="68" aria-pressed="false">Champions League</button></div><div class="sc-res" id="sc-res"></div><p class="sc-note">25/26 è il bilancio. 26/27 è una stima approssimativa: ricavi come nel 25/26, stipendi +4,0 e ammortamenti +25 mln per gli acquisti estivi (Ramos, Moreira, Gila e altri) meno le cessioni (Leão e altri). Aggiunta UEFA: titolo di Europa League circa +33 mln, Champions League circa +68 mln di premi (tutte stime; fonti: UEFA, bilanci dei club).</p>
   <h3 class="h3">2. Il Milan acquista un giocatore <small>Trascina per modificare</small></h3>
   <div class="ctl ctl3">
     <div class="flag" id="q-flag" role="status" aria-live="polite" style="margin:0 0 .6rem"></div>
@@ -685,10 +687,13 @@ $('#wms-q').addEventListener('keydown',function(e){if(e.key==='Escape')wmsOpen(f
 document.addEventListener('click',function(e){if(!$('#wms').contains(e.target))wmsOpen(false)});
 wTable();
 
+var SCs=0,SCe=0;function scen(){var b=SCs?{rev:464.6,wb:183.9,am:146.2}:{rev:464.6,wb:179.9,am:121.2};b.rev+=SCe;return b}
+function scRes(){var c=scen();var tpl='Punto di partenza: costo della rosa <b>{p}%</b> (ricavi {r}, stipendi {w}, ammortamenti {a} mln)';var d=function(x,n){return fmt(x,n)};$('#sc-res').innerHTML=tpl.replace('{p}',d((c.wb+c.am)/c.rev*100,1)).replace('{r}',d(c.rev,1)).replace('{w}',d(c.wb,1)).replace('{a}',d(c.am,1))}
+['sc-sea','sc-eu'].forEach(function(id){document.querySelectorAll('#'+id+' button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('#'+id+' button').forEach(function(o){o.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');if(id==='sc-sea')SCs=+b.dataset.v;else SCe=+b.dataset.v;scRes();drawQ()})})});
 /* kjøp av spiller */
 function drawQ(){
-  var g=function(id){return +$('#'+id).value};
-  var P=g('q-price'),n=g('q-n'),W=g('q-wage'),LIM=.7,REV=464.6,WB=179.9,AM=121.2,RES=-23.7,DEBT=145.3;
+  scRes();var g=function(id){return +$('#'+id).value};
+  var P=g('q-price'),n=g('q-n'),W=g('q-wage'),LIM=.7,SC=scen(),REV=SC.rev,WB=SC.wb,AM=SC.am,RES=-23.7,DEBT=145.3;
   var S=g('s-price'),B=g('s-book'),SW=g('s-wage'),SN=g('s-n'),G=Math.max(S-B,0),AS=SN?B/SN:0,REVn=REV+G,sale=(S>0||B>0||SW>0);
   $('#o-s-price').textContent=money(S,0);$('#o-s-book').textContent=money(B,0);$('#o-s-wage').textContent=money(SW,1);$('#o-s-n').textContent=yrs(SN);
   $('#o-q-price').textContent=money(P,0);$('#o-q-n').textContent=yrs(n);$('#o-q-wage').textContent=money(W,1);
