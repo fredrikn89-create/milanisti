@@ -186,6 +186,13 @@ details.sale>summary::-webkit-details-marker{display:none}
 details.sale>summary:after{content:"▸";font-size:.8rem;color:var(--muted);transition:transform .15s}details.sale[open]>summary:after{transform:rotate(90deg)}
 details.sale>summary small{font:400 .8rem var(--body);color:var(--muted);margin-left:auto;text-align:right}
 details.sale .ctl{margin:0 .5rem .5rem}
+
+details.expl{margin:.2rem 0 .8rem}
+details.expl>summary{display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;list-style:none;font:500 .76rem var(--mono);letter-spacing:.05em;text-transform:uppercase;border:1px solid var(--rule,#d9d2ca);border-radius:999px;padding:.3rem .75rem;background:#fff;color:var(--muted)}
+details.expl>summary::-webkit-details-marker{display:none}
+details.expl>summary:before{content:"ⓘ";font-size:.9rem}
+details.expl[open]>summary{color:var(--fg,#1a1614);border-color:var(--fg,#1a1614)}
+details.expl>div,details.expl>p{margin-top:.6rem}
 </style>
 
 <div class="wrap">
@@ -200,10 +207,10 @@ details.sale .ctl{margin:0 .5rem .5rem}
 
 <!-- ============ KJØP AV SPILLER ============ -->
 <section class="panel" id="p-kjop" role="tabpanel" aria-labelledby="t-kjop" hidden>
-  <div class="key">
+  <details class="expl"><summary>Explanation</summary><div class="key">
     <p><span class="bdg res">Profit/loss</span> What is booked as income and cost in the year: wages, amortisation, profit on sales. Decides whether Milan make a profit or a loss.</p>
     <p><span class="bdg bal">Balance sheet and cash</span> What Milan own and owe: player registrations, cash, debt. A purchase moves money into an asset and is not in itself a cost.</p>
-  </div>
+  </div></details>
   <h3 class="h3">1. Milan today <small>The starting point is locked: latest reported figures</small></h3>
   <div class="base">
     <div class="locked"><span>Result 2025/26 <em class="bdg res">Profit/loss</em></span><b>−€23.7m</b><span>the accounts, approved 29 October 2026</span></div>
@@ -248,7 +255,7 @@ details.sale .ctl{margin:0 .5rem .5rem}
 </section>
 
 <section class="panel" id="p-overganger" role="tabpanel" aria-labelledby="t-overganger" hidden>
-  <p class="sub" style="margin-bottom:.8rem">Milan's purchases and sales from 1996 to today. Coverage is best for the last five years. Before 2016 the list is incomplete, and a window with no rows does not mean Milan did nothing. Amounts in millions of euros, fixed fee without bonuses. The lists are sorted by fee and then by type. Tap a heading to sort by something else, and tap a row for notes and sources.</p>
+  <details class="expl"><summary>Explanation</summary><p class="sub" style="margin-bottom:.8rem">Milan's purchases and sales from 1996 to today. Coverage is best for the last five years. Before 2016 the list is incomplete, and a window with no rows does not mean Milan did nothing. Amounts in millions of euros, fixed fee without bonuses. The lists are sorted by fee and then by type. Tap a heading to sort by something else, and tap a row for notes and sources.</p></details>
   <div class="stats" id="o-stats"></div>
   <div class="srch" id="o-search" role="search"><label for="o-q">Find a player</label><div class="in"><input id="o-q" type="search" autocomplete="off" placeholder="Search for a player, for example Kaká" aria-controls="o-sug"><button type="button" class="x" id="o-x" aria-label="Clear search" hidden>×</button></div><ul id="o-sug" hidden></ul><p class="hint">Pick a match to jump to that season with the player highlighted. The other transfers in the same period stay on the list.</p></div>
   <div id="o-seasons" style="margin:.2rem 0 1rem"></div>
@@ -288,7 +295,7 @@ details.sale .ctl{margin:0 .5rem .5rem}
 <!-- ============ KONTRAKT ============ -->
 <section class="panel" id="p-kontrakt" role="tabpanel" aria-labelledby="t-kontrakt" hidden>
   <h2 class="h2" style="margin-top:0">Extension</h2>
-  <p class="sub" style="margin-bottom:.8rem">If Milan extend a player's contract, his book value is spread over more years in the accounts, and the cost per year falls. How a new purchase is spread over the contract is shown under “Buying a player”.</p>
+  <details class="expl"><summary>Explanation</summary><p class="sub" style="margin-bottom:.8rem">If Milan extend a player's contract, his book value is spread over more years in the accounts, and the cost per year falls. How a new purchase is spread over the contract is shown under “Buying a player”.</p></details>
   <div class="split">
     <div class="ctl">
       <div class="row"><label for="k-orig">The fee Milan paid at the time <output id="o-k-orig"></output></label><input type="range" id="k-orig" min="5" max="150" step="1" value="60"></div>
@@ -322,7 +329,7 @@ details.sale .ctl{margin:0 .5rem .5rem}
 
 <!-- ============ MILANS TALL ============ -->
 <section class="panel" id="p-tall" role="tabpanel" aria-labelledby="t-tall">
-  <div class="key"><p><span class="bdg res">Profit/loss</span> Income and costs in the year (amortisation, wages, profit on sales). <span class="bdg bal">Balance sheet</span> What Milan own and owe (player registrations, cash, debt). Tap a line below the chart to see what it is made up of.</p></div>
+  <details class="expl"><summary>Explanation</summary><div class="key"><p><span class="bdg res">Profit/loss</span> Income and costs in the year (amortisation, wages, profit on sales). <span class="bdg bal">Balance sheet</span> What Milan own and owe (player registrations, cash, debt). Tap a line below the chart to see what it is made up of.</p></div></details>
   <div class="legend" id="t-legend" role="group" aria-label="Choose figures"></div>
   <div class="card">
     <svg class="chart" id="chart-t" viewBox="0 0 560 300" role="img" aria-label="Milan's finances per season"></svg>

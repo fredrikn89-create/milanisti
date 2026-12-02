@@ -186,6 +186,13 @@ details.sale>summary::-webkit-details-marker{display:none}
 details.sale>summary:after{content:"▸";font-size:.8rem;color:var(--muted);transition:transform .15s}details.sale[open]>summary:after{transform:rotate(90deg)}
 details.sale>summary small{font:400 .8rem var(--body);color:var(--muted);margin-left:auto;text-align:right}
 details.sale .ctl{margin:0 .5rem .5rem}
+
+details.expl{margin:.2rem 0 .8rem}
+details.expl>summary{display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;list-style:none;font:500 .76rem var(--mono);letter-spacing:.05em;text-transform:uppercase;border:1px solid var(--rule,#d9d2ca);border-radius:999px;padding:.3rem .75rem;background:#fff;color:var(--muted)}
+details.expl>summary::-webkit-details-marker{display:none}
+details.expl>summary:before{content:"ⓘ";font-size:.9rem}
+details.expl[open]>summary{color:var(--fg,#1a1614);border-color:var(--fg,#1a1614)}
+details.expl>div,details.expl>p{margin-top:.6rem}
 </style>
 
 <div class="wrap">
@@ -200,10 +207,10 @@ details.sale .ctl{margin:0 .5rem .5rem}
 
 <!-- ============ KJØP AV SPILLER ============ -->
 <section class="panel" id="p-kjop" role="tabpanel" aria-labelledby="t-kjop" hidden>
-  <div class="key">
+  <details class="expl"><summary>Spiegazione</summary><div class="key">
     <p><span class="bdg res">Conto economico</span> Ciò che viene registrato come ricavo e come costo nell'anno: ingaggi, ammortamenti, plusvalenze. Determina se il Milan chiude in utile o in perdita.</p>
     <p><span class="bdg bal">Stato patrimoniale e cassa</span> Ciò che il Milan possiede e deve: diritti sulle prestazioni dei giocatori, liquidità, debiti. Un acquisto trasforma denaro in un'attività e non è di per sé un costo.</p>
-  </div>
+  </div></details>
   <h3 class="h3">1. Il Milan oggi <small>Il punto di partenza è fisso: ultimi dati pubblicati</small></h3>
   <div class="base">
     <div class="locked"><span>Risultato d'esercizio 2025/26 <em class="bdg res">Conto economico</em></span><b>−23,7 mln</b><span>bilancio approvato il 29 ottobre 2026</span></div>
@@ -248,7 +255,7 @@ details.sale .ctl{margin:0 .5rem .5rem}
 </section>
 
 <section class="panel" id="p-overganger" role="tabpanel" aria-labelledby="t-overganger" hidden>
-  <p class="sub" style="margin-bottom:.8rem">Acquisti e cessioni del Milan dal 1996 a oggi. La copertura è migliore negli ultimi cinque anni. Prima del 2016 l'elenco è incompleto, e una finestra senza righe non significa che il Milan non abbia fatto operazioni. Importi in milioni di euro, parte fissa senza bonus. Gli elenchi sono ordinati per cifra e poi per tipo. Tocca un'intestazione per ordinare in un altro modo, e una riga per note e fonti.</p>
+  <details class="expl"><summary>Spiegazione</summary><p class="sub" style="margin-bottom:.8rem">Acquisti e cessioni del Milan dal 1996 a oggi. La copertura è migliore negli ultimi cinque anni. Prima del 2016 l'elenco è incompleto, e una finestra senza righe non significa che il Milan non abbia fatto operazioni. Importi in milioni di euro, parte fissa senza bonus. Gli elenchi sono ordinati per cifra e poi per tipo. Tocca un'intestazione per ordinare in un altro modo, e una riga per note e fonti.</p></details>
   <div class="stats" id="o-stats"></div>
   <div class="srch" id="o-search" role="search"><label for="o-q">Trova un giocatore</label><div class="in"><input id="o-q" type="search" autocomplete="off" placeholder="Cerca un giocatore, per esempio Kaká" aria-controls="o-sug"><button type="button" class="x" id="o-x" aria-label="Cancella la ricerca" hidden>×</button></div><ul id="o-sug" hidden></ul><p class="hint">Scegli un risultato per andare a quella stagione con il giocatore evidenziato. Gli altri trasferimenti dello stesso periodo restano in elenco.</p></div>
   <div id="o-seasons" style="margin:.2rem 0 1rem"></div>
@@ -288,7 +295,7 @@ details.sale .ctl{margin:0 .5rem .5rem}
 <!-- ============ KONTRAKT ============ -->
 <section class="panel" id="p-kontrakt" role="tabpanel" aria-labelledby="t-kontrakt" hidden>
   <h2 class="h2" style="margin-top:0">Rinnovo</h2>
-  <p class="sub" style="margin-bottom:.8rem">Se il Milan rinnova il contratto di un giocatore, il valore residuo a bilancio viene ripartito su più anni e il costo annuo scende. Come un nuovo acquisto viene ripartito sulla durata del contratto lo vedi in «Acquistare un giocatore».</p>
+  <details class="expl"><summary>Spiegazione</summary><p class="sub" style="margin-bottom:.8rem">Se il Milan rinnova il contratto di un giocatore, il valore residuo a bilancio viene ripartito su più anni e il costo annuo scende. Come un nuovo acquisto viene ripartito sulla durata del contratto lo vedi in «Acquistare un giocatore».</p></details>
   <div class="split">
     <div class="ctl">
       <div class="row"><label for="k-orig">Costo del cartellino pagato all'epoca <output id="o-k-orig"></output></label><input type="range" id="k-orig" min="5" max="150" step="1" value="60"></div>
@@ -322,7 +329,7 @@ details.sale .ctl{margin:0 .5rem .5rem}
 
 <!-- ============ MILANS TALL ============ -->
 <section class="panel" id="p-tall" role="tabpanel" aria-labelledby="t-tall">
-  <div class="key"><p><span class="bdg res">Conto economico</span> Ricavi e costi dell'anno (ammortamenti, ingaggi, plusvalenze). <span class="bdg bal">Stato patrimoniale</span> Ciò che il Milan possiede e deve (diritti sui giocatori, liquidità, debiti). Tocca una voce sotto il grafico per vedere da cosa è composta.</p></div>
+  <details class="expl"><summary>Spiegazione</summary><div class="key"><p><span class="bdg res">Conto economico</span> Ricavi e costi dell'anno (ammortamenti, ingaggi, plusvalenze). <span class="bdg bal">Stato patrimoniale</span> Ciò che il Milan possiede e deve (diritti sui giocatori, liquidità, debiti). Tocca una voce sotto il grafico per vedere da cosa è composta.</p></div></details>
   <div class="legend" id="t-legend" role="group" aria-label="Scegli i dati"></div>
   <div class="card">
     <svg class="chart" id="chart-t" viewBox="0 0 560 300" role="img" aria-label="I conti del Milan per stagione"></svg>

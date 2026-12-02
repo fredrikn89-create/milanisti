@@ -186,6 +186,13 @@ details.sale>summary::-webkit-details-marker{display:none}
 details.sale>summary:after{content:"▸";font-size:.8rem;color:var(--muted);transition:transform .15s}details.sale[open]>summary:after{transform:rotate(90deg)}
 details.sale>summary small{font:400 .8rem var(--body);color:var(--muted);margin-left:auto;text-align:right}
 details.sale .ctl{margin:0 .5rem .5rem}
+
+details.expl{margin:.2rem 0 .8rem}
+details.expl>summary{display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;list-style:none;font:500 .76rem var(--mono);letter-spacing:.05em;text-transform:uppercase;border:1px solid var(--rule,#d9d2ca);border-radius:999px;padding:.3rem .75rem;background:#fff;color:var(--muted)}
+details.expl>summary::-webkit-details-marker{display:none}
+details.expl>summary:before{content:"ⓘ";font-size:.9rem}
+details.expl[open]>summary{color:var(--fg,#1a1614);border-color:var(--fg,#1a1614)}
+details.expl>div,details.expl>p{margin-top:.6rem}
 </style>
 
 <div class="wrap">
@@ -200,10 +207,10 @@ details.sale .ctl{margin:0 .5rem .5rem}
 
 <!-- ============ KJØP AV SPILLER ============ -->
 <section class="panel" id="p-kjop" role="tabpanel" aria-labelledby="t-kjop" hidden>
-  <div class="key">
+  <details class="expl"><summary>Forklaring</summary><div class="key">
     <p><span class="bdg res">Resultat</span> Det som føres som inntekt og kostnad i året: lønn, avskrivning, gevinst på salg. Avgjør om Milan går med overskudd eller underskudd.</p>
     <p><span class="bdg bal">Balanse og penger</span> Det Milan eier og skylder: spillerrettigheter, kontanter, gjeld. Et kjøp flytter penger til en eiendel og er ikke i seg selv en kostnad.</p>
-  </div>
+  </div></details>
   <h3 class="h3">1. Milan i dag <small>Utgangspunktet er låst: siste rapporterte tall</small></h3>
   <div class="base">
     <div class="locked"><span>Resultat 2025/26 <em class="bdg res">Resultat</em></span><b>−23,7 mill.</b><span>regnskapet, godkjent 29. oktober 2026</span></div>
@@ -248,7 +255,7 @@ details.sale .ctl{margin:0 .5rem .5rem}
 </section>
 
 <section class="panel" id="p-overganger" role="tabpanel" aria-labelledby="t-overganger" hidden>
-  <p class="sub" style="margin-bottom:.8rem">Milans kjøp og salg fra 1996 til i dag. Dekningen er best de siste fem årene. Før 2016 er listen ufullstendig, og et vindu uten rader betyr ikke at Milan ikke gjorde noe. Beløp i millioner euro, fast sum uten bonuser. Listene er sortert på sum og deretter type. Trykk på en overskrift for å sortere på noe annet, og på en rad for merknader og kilder.</p>
+  <details class="expl"><summary>Forklaring</summary><p class="sub" style="margin-bottom:.8rem">Milans kjøp og salg fra 1996 til i dag. Dekningen er best de siste fem årene. Før 2016 er listen ufullstendig, og et vindu uten rader betyr ikke at Milan ikke gjorde noe. Beløp i millioner euro, fast sum uten bonuser. Listene er sortert på sum og deretter type. Trykk på en overskrift for å sortere på noe annet, og på en rad for merknader og kilder.</p></details>
   <div class="stats" id="o-stats"></div>
   <div class="srch" id="o-search" role="search"><label for="o-q">Finn en spiller</label><div class="in"><input id="o-q" type="search" autocomplete="off" placeholder="Søk etter en spiller, for eksempel Kaká" aria-controls="o-sug"><button type="button" class="x" id="o-x" aria-label="Tøm søket" hidden>×</button></div><ul id="o-sug" hidden></ul><p class="hint">Velg et treff for å hoppe til sesongen og få spilleren markert. De andre overgangene i samme periode blir stående.</p></div>
   <div id="o-seasons" style="margin:.2rem 0 1rem"></div>
@@ -288,7 +295,7 @@ details.sale .ctl{margin:0 .5rem .5rem}
 <!-- ============ KONTRAKT ============ -->
 <section class="panel" id="p-kontrakt" role="tabpanel" aria-labelledby="t-kontrakt" hidden>
   <h2 class="h2" style="margin-top:0">Forlengelse</h2>
-  <p class="sub" style="margin-bottom:.8rem">Forlenger Milan en spiller, fordeles restverdien i regnskapet over flere år, og kostnaden per år faller. Hvordan et nytt kjøp fordeles over kontrakten ser du under «Kjøp av spiller».</p>
+  <details class="expl"><summary>Forklaring</summary><p class="sub" style="margin-bottom:.8rem">Forlenger Milan en spiller, fordeles restverdien i regnskapet over flere år, og kostnaden per år faller. Hvordan et nytt kjøp fordeles over kontrakten ser du under «Kjøp av spiller».</p></details>
   <div class="split">
     <div class="ctl">
       <div class="row"><label for="k-orig">Kjøpesummen Milan betalte den gang <output id="o-k-orig"></output></label><input type="range" id="k-orig" min="5" max="150" step="1" value="60"></div>
@@ -322,7 +329,7 @@ details.sale .ctl{margin:0 .5rem .5rem}
 
 <!-- ============ MILANS TALL ============ -->
 <section class="panel" id="p-tall" role="tabpanel" aria-labelledby="t-tall">
-  <div class="key"><p><span class="bdg res">Resultat</span> Inntekter og kostnader i året (avskrivning, lønn, gevinst på salg). <span class="bdg bal">Balanse</span> Det Milan eier og skylder (spillerrettigheter, kontanter, gjeld). Trykk på en linje under grafen for å se hva den består av.</p></div>
+  <details class="expl"><summary>Forklaring</summary><div class="key"><p><span class="bdg res">Resultat</span> Inntekter og kostnader i året (avskrivning, lønn, gevinst på salg). <span class="bdg bal">Balanse</span> Det Milan eier og skylder (spillerrettigheter, kontanter, gjeld). Trykk på en linje under grafen for å se hva den består av.</p></div></details>
   <div class="legend" id="t-legend" role="group" aria-label="Velg tall"></div>
   <div class="card">
     <svg class="chart" id="chart-t" viewBox="0 0 560 300" role="img" aria-label="Milans økonomi per sesong"></svg>
