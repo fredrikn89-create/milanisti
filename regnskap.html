@@ -25,7 +25,7 @@
 <link rel="icon" type="image/png" href="/img/favicon-96.png" sizes="96x96">
 <link rel="icon" type="image/png" href="/img/favicon-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=202612050918">
+<link rel="stylesheet" href="style.css?v=202612050919">
 <link rel="alternate" hreflang="en" href="regnskap.html">
 <link rel="alternate" hreflang="it" href="it/regnskap.html">
 <link rel="alternate" hreflang="nb" href="no/regnskap.html">
@@ -182,7 +182,7 @@ function perfChart(box){var h=300,f=frame(box,h),s=f[0],W=f[1],m={l:44,r:16,t:16
 function tiles(){var vg=document.querySelector('[data-valgt]');if(vg&&P.kl){var kk=P.kinds[cur]||'season';vg.textContent=P.kl.sel+': '+cur+' – '+P.kl[kk]}var box=document.querySelector('[data-tiles]'),i=A.indexOf(cur),d=D[cur],pv=i>0?D[A[i-1]]:null;box.textContent='';
  function delta(a,b,good){if(a==null||b==null)return '';var dd=a-b;if(Math.abs(dd)<0.05)return L.same+' '+A[i-1];return (dd>0?L.up:L.down)+' '+A[i-1]+' ('+(dd>0?'+':'−')+num(Math.abs(dd))+')'}
  var t=[[L.rev,eur(d.rev_total),delta(d.rev_total,pv&&pv.rev_total)],[L.cost,eur(d.cost_total),delta(d.cost_total,pv&&pv.cost_total)],[L.res,eur(d.net_result,true),delta(d.net_result,pv&&pv.net_result)],
-  [L.ratio,rt(d)!=null?num(rt(d),0)+' %':'–',(P.limit[cur]?L.limit+' '+P.limit[cur]+' %':L.nolimit),((P.ex||{})[cur]||{}).ratio,'%'],[L.net,eur(d.transfer_spend),''],[L.pos,d.league_pos?d.league_pos+'.':L.ns,d.league_points!=null?d.league_points+' '+L.p:'']];
+  [L.ratio,rt(d)!=null?num(rt(d),0)+' %':'–',(P.limit[cur]?L.limit+' '+P.limit[cur]+' %':L.nolimit),((P.ex||{})[cur]||{}).ratio,'%'],[L.net,eur(d.transfer_spend),'']];
  var ex=((P.ex||{})[cur]||{}).net;if(ex){var k=t.findIndex(function(z){return z[0]===L.net});t.splice(k,1,[ex[0],eur(d.transfer_spend),ex[1]],[ex[2],'≈ € '+num(ex[4],0)+' m',ex[3]])}
  t.forEach(function(x){var dv=document.createElement('div');dv.className='fin-tile';
 
