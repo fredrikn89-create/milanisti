@@ -793,6 +793,7 @@ html, body { overflow-x: clip; }
 .die { display: inline-grid; place-items: center; min-width: 1.9rem; height: 1.9rem; padding: 0 0.3rem; font-weight: 700; font-size: 0.95rem; border: 1px solid var(--rule); border-radius: 4px; background: #fff; }
 .die.d8, .die.d9, .die.d10 { background: var(--red); border-color: var(--red); color: #fff; }
 .die.d7 { border-color: var(--fg); }
+.fig-rank .die.d7 { background: var(--red); border-color: var(--red); color: #fff; }
 .die.d1, .die.d2, .die.d3, .die.d4, .die.d5 { color: var(--muted); }
 .die.na { color: var(--muted); border-style: dashed; }
 .pitch-row { display: grid; grid-template-columns: 1fr; gap: 0.8rem; max-width: 26rem; margin: 0 auto; }
