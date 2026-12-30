@@ -1788,3 +1788,8 @@ body:has(.to-frame) .fin-upd { font-size: 0.72rem; margin-top: 1rem; }
   .fig-advent .adv-x blockquote p { font-size: 1.06rem; }
 }
 @media (prefers-reduced-motion: reduce) { .fig-advent .adv-sh::before, .fig-advent .adv-x > * { animation: none; } .fig-advent .adv-pic, .fig-advent .adv-pic img { transition: none; } }
+/* Ekte foto på desktop (Fredrik 30.12.2026): bildet går helt ut i kanten, uten svarte felt. Rammen får bildets 8:5-format, så ingenting beskjæres */
+@media (min-width: 761px) {
+  .feed .item:not(:has(.readmore[aria-expanded="true"])) .art-fig.real-photo { align-self: start; aspect-ratio: 8 / 5; height: auto; min-height: 0; max-height: none; }
+  .feed .item .art-fig.real-photo img:not(.comp-logo) { object-fit: cover; background: none; }
+}
