@@ -1743,48 +1743,44 @@ body:has(.to-frame) .fin-upd { font-size: 0.72rem; margin-top: 1rem; }
 .fig-rank .rl-more { display: inline-block; margin-top: 0.45rem; font: 500 0.64rem var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--red); }
 .bp-more { margin: 0; padding: 0 1rem 1rem; font: 500 0.72rem var(--mono); letter-spacing: 0.04em; text-transform: uppercase; } .bp-more a { color: var(--red); }
 
-/* Årsoppsummering (Fredrik 30.12.2026): lyst kort med rød toppflate, skygge og rolig skimmer; details/summary, ingen JS */
-.fig-year { border: 0; padding: 0; overflow: hidden; border-radius: 18px; color: #241c1d; background: linear-gradient(180deg, #fbf8f4, #f1ebe4); box-shadow: 0 2px 4px rgba(60, 10, 18, 0.10), 0 18px 40px -12px rgba(90, 8, 24, 0.30), inset 0 0 0 1px rgba(120, 20, 35, 0.10); }
-.fig-year .yl-top { position: relative; overflow: hidden; isolation: isolate; padding: 1.8rem 1.8rem 1.6rem; color: #fff; background: radial-gradient(120% 140% at 12% -20%, #e0243f 0%, #b0102a 42%, #6f0718 100%); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28), inset 0 -1px 0 rgba(0, 0, 0, 0.25); }
-.fig-year .yl-top::after { content: ""; position: absolute; z-index: -1; top: -20%; bottom: -20%; left: -60%; width: 45%; transform: skewX(-18deg); background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.05) 30%, rgba(255, 255, 255, 0.22) 50%, rgba(255, 255, 255, 0.05) 70%, transparent); animation: yl-sheen 7s ease-in-out infinite; pointer-events: none; }
-@keyframes yl-sheen { 0%, 55% { left: -60%; } 100% { left: 140%; } }
+/* Årsoppsummering (Fredrik 30.12.2026): svart med dybde, skygge og stillestående glans (ingen bevegelig sveip); details/summary, ingen JS */
+.fig-year { border: 0; padding: 0; overflow: hidden; border-radius: 18px; color: #f4f1ee; background: radial-gradient(90% 40% at 100% 100%, rgba(176, 16, 42, 0.22), transparent 70%), linear-gradient(180deg, #1c1b1e, #0e0e10); box-shadow: 0 2px 4px rgba(0, 0, 0, 0.25), 0 22px 44px -14px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.16), inset 0 0 0 1px rgba(255, 255, 255, 0.07); }
+.fig-year .yl-top { position: relative; padding: 1.8rem 1.8rem 1.6rem; color: #fff; background: linear-gradient(118deg, transparent 38%, rgba(255, 255, 255, 0.07) 52%, rgba(255, 255, 255, 0.015) 64%, transparent 70%), radial-gradient(110% 130% at 8% -25%, rgba(214, 30, 58, 0.55), transparent 62%), linear-gradient(180deg, #29272b, #131315); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 12px 24px -14px rgba(0, 0, 0, 0.9); border-bottom: 2px solid #b0102a; }
 .fig-year .fig-h { font: 800 1.65rem/1.12 var(--display); letter-spacing: -0.01em; color: #fff; text-shadow: 0 2px 10px rgba(40, 0, 8, 0.45); }
 .fig-year .fig-h::before { display: none; }
-.fig-year .fig-sub { color: #ffd9dd; }
+.fig-year .fig-sub { color: #cfc9c6; }
 .fig-year .yl-nums { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.75rem; margin: 1.3rem 0 0; }
-.fig-year .yl-nums div { padding: 0.9rem 0.9rem 0.85rem; border-radius: 12px; background: linear-gradient(160deg, rgba(255, 255, 255, 0.20), rgba(255, 255, 255, 0.07)); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), inset 0 0 0 1px rgba(255, 255, 255, 0.12), 0 10px 22px -10px rgba(30, 0, 6, 0.65); }
+.fig-year .yl-nums div { padding: 0.9rem 0.9rem 0.85rem; border-radius: 12px; background: linear-gradient(160deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0.03) 55%, rgba(255, 255, 255, 0.06)); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3), inset 0 0 0 1px rgba(255, 255, 255, 0.09), 0 12px 22px -10px rgba(0, 0, 0, 0.85); }
 .fig-year .yl-nums b { display: block; font: 800 1.55rem/1.05 var(--display); letter-spacing: -0.02em; color: #fff; white-space: nowrap; }
-.fig-year .yl-nums span { display: block; margin-top: 0.35rem; font: 400 0.8rem/1.35 var(--display); color: #ffe3e6; }
+.fig-year .yl-nums span { display: block; margin-top: 0.35rem; font: 400 0.8rem/1.35 var(--display); color: #cdc7c4; }
 .fig-year .yl-body { padding: 1.3rem 1.4rem 1.3rem; }
 .fig-year .yl { list-style: none; margin: 0; padding: 0; }
 .fig-year .yl li { margin: 0 0 0.6rem; padding: 0; border: 0; }
 .fig-year .yl li:last-child { margin-bottom: 0; }
 .fig-year .yl li::before { content: none; }
-.fig-year details { border-radius: 12px; background: linear-gradient(180deg, #ffffff, #fdfbf9); box-shadow: 0 1px 2px rgba(60, 10, 18, 0.10), 0 6px 14px -8px rgba(60, 10, 18, 0.28), inset 0 0 0 1px rgba(120, 20, 35, 0.07); transition: box-shadow 0.25s, transform 0.25s; }
-.fig-year details:hover { transform: translateY(-1px); box-shadow: 0 2px 3px rgba(60, 10, 18, 0.10), 0 12px 22px -10px rgba(90, 8, 24, 0.38), inset 0 0 0 1px rgba(176, 16, 42, 0.22); }
-.fig-year details[open] { transform: none; box-shadow: 0 2px 4px rgba(60, 10, 18, 0.10), 0 18px 32px -14px rgba(90, 8, 24, 0.40), inset 4px 0 0 #b0102a, inset 0 0 0 1px rgba(176, 16, 42, 0.16); }
-.fig-year summary { position: relative; overflow: hidden; list-style: none; cursor: pointer; display: grid; grid-template-columns: 6.4rem 1fr 1.7rem; gap: 0 0.9rem; align-items: center; padding: 0.85rem 1rem 0.85rem 1.2rem; border-radius: 12px; -webkit-tap-highlight-color: transparent; }
+.fig-year details { border-radius: 12px; background: linear-gradient(165deg, #343136 0%, #232226 38%, #1c1b1e 100%); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14), inset 0 0 0 1px rgba(255, 255, 255, 0.05), 0 2px 3px rgba(0, 0, 0, 0.5), 0 12px 18px -10px rgba(0, 0, 0, 0.85); transition: box-shadow 0.25s, transform 0.25s; }
+.fig-year details:hover { transform: translateY(-1px); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), inset 0 0 0 1px rgba(224, 36, 63, 0.4), 0 2px 3px rgba(0, 0, 0, 0.5), 0 16px 24px -10px rgba(0, 0, 0, 0.9); }
+.fig-year details[open] { transform: none; box-shadow: inset 4px 0 0 #c8142f, inset 0 1px 0 rgba(255, 255, 255, 0.16), inset 0 0 0 1px rgba(255, 255, 255, 0.07), 0 20px 30px -14px rgba(0, 0, 0, 0.95); }
+.fig-year summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 6.4rem 1fr 1.7rem; gap: 0 0.9rem; align-items: center; padding: 0.85rem 1rem 0.85rem 1.2rem; border-radius: 12px; -webkit-tap-highlight-color: transparent; }
 .fig-year summary::-webkit-details-marker { display: none; }
-.fig-year summary::after { content: ""; position: absolute; top: 0; bottom: 0; left: -45%; width: 35%; transform: skewX(-18deg); background: linear-gradient(90deg, transparent, rgba(224, 36, 63, 0.10), transparent); pointer-events: none; }
-.fig-year summary:hover::after { left: 120%; transition: left 0.8s ease; }
-.fig-year .yl-m { font: 700 0.9rem/1.3 var(--display); color: #b0102a; }
-.fig-year .yl-h { font: 700 1.12rem/1.3 var(--display); color: #241c1d; }
-.fig-year .yl-i { position: relative; justify-self: end; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: linear-gradient(180deg, #fff, #f3ecec); box-shadow: 0 1px 3px rgba(60, 10, 18, 0.22), inset 0 0 0 1px rgba(176, 16, 42, 0.14); }
-.fig-year .yl-i::before, .fig-year .yl-i::after { content: ""; position: absolute; left: 0.5rem; right: 0.5rem; top: calc(50% - 1px); height: 2px; border-radius: 2px; background: #b0102a; }
+.fig-year .yl-m { font: 700 0.9rem/1.3 var(--display); color: #ff6274; }
+.fig-year .yl-h { font: 700 1.12rem/1.3 var(--display); color: #f7f4f1; }
+.fig-year .yl-i { position: relative; justify-self: end; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: linear-gradient(180deg, #47434a, #28272b); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 2px 5px rgba(0, 0, 0, 0.6); }
+.fig-year .yl-i::before, .fig-year .yl-i::after { content: ""; position: absolute; left: 0.5rem; right: 0.5rem; top: calc(50% - 1px); height: 2px; border-radius: 2px; background: #f4f1ee; }
 .fig-year .yl-i::after { transform: rotate(90deg); transition: transform 0.2s; }
 .fig-year details[open] .yl-i { background: linear-gradient(180deg, #d81f3a, #8f0a20); }
 .fig-year details[open] .yl-i::before, .fig-year details[open] .yl-i::after { background: #fff; }
 .fig-year details[open] .yl-i::after { transform: rotate(0); }
-.fig-year summary:focus-visible { outline: 2px solid #b0102a; outline-offset: -2px; }
+.fig-year summary:focus-visible { outline: 2px solid #ff6274; outline-offset: -2px; }
 .fig-year .yl-x { margin: 0; padding: 0.1rem 3.3rem 1.3rem 8.5rem; }
 .fig-year .yl-x > * { margin: 0 0 1rem; padding: 0; border: 0; background: none; }
 .fig-year .yl-x > :last-child { margin-bottom: 0; }
-.fig-year .yl-x .yl-t p { margin: 0; font-size: 0.98rem; line-height: 1.55; color: #3b3032; }
-.fig-year .yl-x blockquote { padding: 0.85rem 1rem 0.8rem 1.1rem; border-radius: 10px; border-left: 3px solid #b0102a; background: linear-gradient(135deg, #fbeef0, #f8f2ee); box-shadow: inset 0 1px 0 #fff, 0 4px 12px -8px rgba(90, 8, 24, 0.35); }
-.fig-year .yl-x blockquote p { margin: 0; font: 600 1.1rem/1.42 var(--display); font-style: normal; color: #5a0a18; text-wrap: pretty; }
-.fig-year .yl-x cite { display: block; margin-top: 0.3rem; font: 400 0.78rem/1.4 var(--display); font-style: normal; color: #8a7b7d; }
-.fig-year .fig-note { margin: 1.1rem 0.2rem 0; color: #7d6f71; }
-@media (prefers-reduced-motion: reduce) { .fig-year .yl-top::after { animation: none; display: none; } .fig-year summary::after { display: none; } .fig-year details, .fig-year details:hover { transform: none; transition: none; } }
+.fig-year .yl-x .yl-t p { margin: 0; font-size: 0.98rem; line-height: 1.55; color: #ded9d6; }
+.fig-year .yl-x blockquote { padding: 0.85rem 1rem 0.8rem 1.1rem; border-radius: 10px; border-left: 3px solid #c8142f; background: linear-gradient(135deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.025) 60%, rgba(176, 16, 42, 0.12)); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 8px 16px -10px rgba(0, 0, 0, 0.9); }
+.fig-year .yl-x blockquote p { margin: 0; font: 600 1.1rem/1.42 var(--display); font-style: normal; color: #fff; text-wrap: pretty; }
+.fig-year .yl-x cite { display: block; margin-top: 0.3rem; font: 400 0.78rem/1.4 var(--display); font-style: normal; color: #9d9794; }
+.fig-year .fig-note { margin: 1.1rem 0.2rem 0; color: #a39d9a; }
+@media (prefers-reduced-motion: reduce) { .fig-year details, .fig-year details:hover { transform: none; transition: none; } }
 @media (max-width: 640px) {
   .fig-year { border-radius: 14px; }
   .fig-year .yl-top { padding: 1.3rem 1rem 1.1rem; }
